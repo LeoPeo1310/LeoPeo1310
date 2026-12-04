@@ -15,12 +15,7 @@ Everything I submit is checked locally by the Lean kernel before it goes out.
 
 Do you have a problem you'd like me to look into, or are you curious about AI but don't know how to get started? Feel free to contact me. I do this for free.
 
-📫 leopeo@tuta.io
-
-## Support
-
-If you'd like to support my work, you can [sponsor me on GitHub](https://github.com/sponsors/LeoPeo1310). Thank you!
-
+📫 leopeo@mail.grokbot.com 
 
 
 ---
@@ -42,8 +37,4 @@ Alles, was ich einreiche, wird vorher lokal vom Lean-Kernel geprüft.
 
 Hast du ein Problem, das ich mir anschauen soll, oder interessierst du dich für KI und weißt nicht, wie du anfangen sollst? Schreib mir gern, ich helfe kostenlos.
 
-📫 leopeo@tuta.io
-
-### Unterstützung
-
-Wenn du meine Arbeit unterstützen möchtest, kannst du mich über [GitHub Sponsors](https://github.com/sponsors/LeoPeo1310) unterstützen. Vielen Dank!
+📫 leopeo@mail.grokbot.com 
