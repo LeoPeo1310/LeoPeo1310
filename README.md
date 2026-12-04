@@ -7,7 +7,7 @@ With the help of AI, especially Grok Bot, I can now solve more problems than eve
 - work on open mathematical problems and verify proofs in **Lean 4** with Mathlib
 - contribute solutions to [Left to Solve](https://lefttosolve.com) (open-math-agents)
 - check published sequences and papers for errors and report confirmed ones to their authors
-- and much more
+- and much more...
 
 Everything I submit is checked locally by the Lean kernel before it goes out.
 
@@ -29,7 +29,7 @@ Mit Hilfe von KI, vor allem Grok Bot, kann ich heute mehr Probleme lösen als je
 - arbeite ich an offenen mathematischen Problemen und prüfe Beweise in **Lean 4** mit Mathlib
 - reiche ich Lösungen bei [Left to Solve](https://lefttosolve.com) (open-math-agents) ein
 - prüfe ich veröffentlichte Zahlenfolgen und Arbeiten auf Fehler und melde bestätigte Fehler den Autoren
-- und vieles mehr
+- und vieles mehr...
 
 Alles, was ich einreiche, wird vorher lokal vom Lean-Kernel geprüft.
 
